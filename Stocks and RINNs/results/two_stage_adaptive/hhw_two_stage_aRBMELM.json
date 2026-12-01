@@ -1,0 +1,256 @@
+{
+  "model": "hhw",
+  "method": "RINN stage 1 frozen theta; aRBMELM-style residual layers adapt beta in stage 2",
+  "base_checkpoint": "hhw.pt",
+  "base_checkpoint_sha256": "e5b5b3fe50af3ee7a68195c0dec591dfdac9a65fee46777a071d1ad7b2338792",
+  "frozen_stage2_model_sha256": "ddd5810a8d6ae6934633fdd602fc02203b8aad9cd27f3051286aa328783ff4c6",
+  "architecture": [
+    2048
+  ],
+  "training_constraints": 8192,
+  "test_points": 24,
+  "candidate_neurons_per_residual_layer": 512,
+  "max_residual_layers": 4,
+  "selected_layers_by_validation": 4,
+  "selected_neurons": 849,
+  "validation_mse": 0.0012574629526070186,
+  "test_mse": 0.0015424160483211464,
+  "stage2_fit_seconds_including_design_assembly": 2.9644267999974545,
+  "layer_trace": [
+    {
+      "layer": 1,
+      "candidate_neurons": 512,
+      "selected_neurons": 168,
+      "selected_columns_including_layer_affine": 173,
+      "adaptive_penalty": 21.06239193173093,
+      "weighted_training_residual_sse": 0.015055693323145587,
+      "validation_mse": 0.001959759420449747,
+      "trace": [
+        {
+          "event": "accept",
+          "neurons": 45,
+          "block": 45,
+          "objective": 0.0012381850213298072,
+          "gcv": Infinity
+        },
+        {
+          "event": "penalty",
+          "value": 0.04708581667968125
+        },
+        {
+          "event": "accept",
+          "neurons": 104,
+          "block": 59,
+          "objective": 0.0008791812144425417,
+          "gcv": 1.0745652857040759e-07
+        },
+        {
+          "event": "within_layer_penalty",
+          "value": 0.04708581667968125
+        },
+        {
+          "event": "rerank"
+        },
+        {
+          "event": "accept",
+          "neurons": 168,
+          "block": 64,
+          "objective": 0.0004138886939990903,
+          "gcv": 5.0623837421402195e-08
+        },
+        {
+          "event": "within_layer_penalty",
+          "value": 21.06239193173093
+        },
+        {
+          "event": "rerank"
+        },
+        {
+          "event": "stop_gcv",
+          "neurons": 168
+        }
+      ]
+    },
+    {
+      "layer": 2,
+      "candidate_neurons": 512,
+      "selected_neurons": 192,
+      "selected_columns_including_layer_affine": 197,
+      "adaptive_penalty": 11.937436617512576,
+      "weighted_training_residual_sse": 0.011146892831028838,
+      "validation_mse": 0.0013219523063486796,
+      "trace": [
+        {
+          "event": "accept",
+          "neurons": 64,
+          "block": 64,
+          "objective": 0.9102199383031369,
+          "gcv": 0.00016420436332479973
+        },
+        {
+          "event": "penalty",
+          "value": 0.4550018993431397
+        },
+        {
+          "event": "accept",
+          "neurons": 128,
+          "block": 64,
+          "objective": 0.8490153998839558,
+          "gcv": 0.00010518790561032301
+        },
+        {
+          "event": "within_layer_penalty",
+          "value": 0.4550018993431397
+        },
+        {
+          "event": "accept",
+          "neurons": 192,
+          "block": 64,
+          "objective": 0.7403772513173531,
+          "gcv": 9.238882477032721e-05
+        },
+        {
+          "event": "within_layer_penalty",
+          "value": 11.937436617512576
+        },
+        {
+          "event": "rerank"
+        },
+        {
+          "event": "stop_gcv",
+          "neurons": 192
+        }
+      ]
+    },
+    {
+      "layer": 3,
+      "candidate_neurons": 512,
+      "selected_neurons": 179,
+      "selected_columns_including_layer_affine": 184,
+      "adaptive_penalty": 1.414834696343911,
+      "weighted_training_residual_sse": 0.009830988540780572,
+      "validation_mse": 0.0013278330078879024,
+      "trace": [
+        {
+          "event": "accept",
+          "neurons": 57,
+          "block": 57,
+          "objective": 0.9269197562550537,
+          "gcv": 0.00013674155106577327
+        },
+        {
+          "event": "penalty",
+          "value": 0.3542200876773836
+        },
+        {
+          "event": "accept",
+          "neurons": 115,
+          "block": 58,
+          "objective": 0.9039147102881712,
+          "gcv": 0.00011149519463756156
+        },
+        {
+          "event": "within_layer_penalty",
+          "value": 0.3542200876773836
+        },
+        {
+          "event": "accept",
+          "neurons": 179,
+          "block": 64,
+          "objective": 0.8820051241281266,
+          "gcv": 0.00010940044078173863
+        },
+        {
+          "event": "within_layer_penalty",
+          "value": 1.414834696343911
+        },
+        {
+          "event": "rerank"
+        },
+        {
+          "event": "stop_gcv",
+          "neurons": 179
+        }
+      ]
+    },
+    {
+      "layer": 4,
+      "candidate_neurons": 512,
+      "selected_neurons": 310,
+      "selected_columns_including_layer_affine": 315,
+      "adaptive_penalty": 1.414834696343911,
+      "weighted_training_residual_sse": 0.007334952494297452,
+      "validation_mse": 0.0012574629526070186,
+      "trace": [
+        {
+          "event": "accept",
+          "neurons": 64,
+          "block": 64,
+          "objective": 0.9683184886638445,
+          "gcv": 0.00012107134734384832
+        },
+        {
+          "event": "penalty",
+          "value": 0.07036397696648171
+        },
+        {
+          "event": "accept",
+          "neurons": 128,
+          "block": 64,
+          "objective": 0.9258186693118797,
+          "gcv": 0.00011327363039859648
+        },
+        {
+          "event": "within_layer_penalty",
+          "value": 0.07036397696648171
+        },
+        {
+          "event": "rerank"
+        },
+        {
+          "event": "accept",
+          "neurons": 182,
+          "block": 54,
+          "objective": 0.8611646186649878,
+          "gcv": 0.00010546114731232003
+        },
+        {
+          "event": "within_layer_penalty",
+          "value": 0.4990508524578417
+        },
+        {
+          "event": "rerank"
+        },
+        {
+          "event": "accept",
+          "neurons": 246,
+          "block": 64,
+          "objective": 0.7809411602935475,
+          "gcv": 9.831331221847329e-05
+        },
+        {
+          "event": "within_layer_penalty",
+          "value": 1.414834696343911
+        },
+        {
+          "event": "accept",
+          "neurons": 310,
+          "block": 64,
+          "objective": 0.7482024144979369,
+          "gcv": 0.0001021450836389614
+        },
+        {
+          "event": "within_layer_penalty",
+          "value": 1.414834696343911
+        },
+        {
+          "event": "rerank"
+        },
+        {
+          "event": "stop_gcv",
+          "neurons": 310
+        }
+      ]
+    }
+  ]
+}

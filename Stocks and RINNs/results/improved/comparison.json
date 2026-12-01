@@ -1,0 +1,22 @@
+[
+  {
+    "model": "bs",
+    "plan": "pricing_r8",
+    "seed": 47,
+    "epoch": 50,
+    "validation_mse": 1.1375027286092817e-08,
+    "test_mse": 7.271065129908827e-09,
+    "paper_pielm_mse": 6.97e-08,
+    "paper_pinn_mse": 4.19e-05
+  },
+  {
+    "model": "hhw",
+    "plan": "pricing_r10",
+    "seed": 47,
+    "epoch": 1,
+    "validation_mse": 0.00024304386151434874,
+    "test_mse": 0.00012775375719703354,
+    "paper_pielm_mse": 0.00766,
+    "paper_pinn_mse": 4.98e-05
+  }
+]

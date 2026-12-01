@@ -1,0 +1,5 @@
+{
+  "mean_squared_standard_error": 1.7714513851585593e-06,
+  "step_refinement_mse": 3.3833457113684625e-06,
+  "note": "Step differences include independent MC sampling noise; not pure bias estimates."
+}

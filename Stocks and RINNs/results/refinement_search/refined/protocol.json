@@ -1,0 +1,46 @@
+{
+  "seed": 47,
+  "plans": {
+    "deep_small": {
+      "widths": [
+        128,
+        512
+      ],
+      "init": 0.2,
+      "broad_bias": false,
+      "structured": false
+    },
+    "shallow": {
+      "widths": [
+        1024
+      ],
+      "init": 3.0,
+      "broad_bias": true,
+      "structured": false
+    },
+    "structured": {
+      "widths": [
+        1536
+      ],
+      "init": 10.0,
+      "broad_bias": true,
+      "structured": true
+    }
+  },
+  "epochs": 200,
+  "checks": [
+    0,
+    1,
+    25,
+    50,
+    100,
+    200
+  ],
+  "lr": 0.001,
+  "epsilon": 0.01,
+  "affine": true,
+  "normalize_columns": true,
+  "rcond": 1e-12,
+  "selection": "Minimum summed per-condition training RMSE among positive-epoch checkpoints within each plan; minimum validation price MSE across plans. Epoch zero is a diagnostic only. Test set unopened during search.",
+  "extension": "RINN-es-inspired checkpoint restoration, affine enrichment, initialization and optional structured shallow features; not literal heat-example replication."
+}

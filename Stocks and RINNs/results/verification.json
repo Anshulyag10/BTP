@@ -1,0 +1,101 @@
+{
+  "checkpoints_verified": 16,
+  "checks": [
+    {
+      "run": "results\\basic",
+      "model": "bs_47_PIELM_matched",
+      "recomputed_mse": 3.748078827277219e-05,
+      "max_prediction_difference": 0.0
+    },
+    {
+      "run": "results\\basic",
+      "model": "bs_47_RINN_basic",
+      "recomputed_mse": 1.8200765643560893e-05,
+      "max_prediction_difference": 0.0
+    },
+    {
+      "run": "results\\basic",
+      "model": "bs_48_PIELM_matched",
+      "recomputed_mse": 2.0288113632035492e-05,
+      "max_prediction_difference": 0.0
+    },
+    {
+      "run": "results\\basic",
+      "model": "bs_48_RINN_basic",
+      "recomputed_mse": 2.0276092909109294e-05,
+      "max_prediction_difference": 0.0
+    },
+    {
+      "run": "results\\basic",
+      "model": "bs_49_PIELM_matched",
+      "recomputed_mse": 1.8622422901107114e-05,
+      "max_prediction_difference": 0.0
+    },
+    {
+      "run": "results\\basic",
+      "model": "bs_49_RINN_basic",
+      "recomputed_mse": 1.4321797949129453e-05,
+      "max_prediction_difference": 0.0
+    },
+    {
+      "run": "results\\basic",
+      "model": "hhw_47_PIELM_matched",
+      "recomputed_mse": 0.034696105161733576,
+      "max_prediction_difference": 0.0
+    },
+    {
+      "run": "results\\basic",
+      "model": "hhw_47_RINN_basic",
+      "recomputed_mse": 0.027275768564383504,
+      "max_prediction_difference": 0.0
+    },
+    {
+      "run": "results\\basic",
+      "model": "hhw_48_PIELM_matched",
+      "recomputed_mse": 0.1479323019604815,
+      "max_prediction_difference": 0.0
+    },
+    {
+      "run": "results\\basic",
+      "model": "hhw_48_RINN_basic",
+      "recomputed_mse": 0.1525427528462867,
+      "max_prediction_difference": 0.0
+    },
+    {
+      "run": "results\\basic",
+      "model": "hhw_49_PIELM_matched",
+      "recomputed_mse": 0.10839013202042126,
+      "max_prediction_difference": 0.0
+    },
+    {
+      "run": "results\\basic",
+      "model": "hhw_49_RINN_basic",
+      "recomputed_mse": 0.3551470152889187,
+      "max_prediction_difference": 0.0
+    },
+    {
+      "run": "results\\paper_width",
+      "model": "bs_47_PIELM_matched",
+      "recomputed_mse": 4.0108547787152475e-07,
+      "max_prediction_difference": 0.0
+    },
+    {
+      "run": "results\\paper_width",
+      "model": "bs_47_RINN_basic",
+      "recomputed_mse": 7.638086186038102e-07,
+      "max_prediction_difference": 0.0
+    },
+    {
+      "run": "results\\paper_width",
+      "model": "hhw_47_PIELM_matched",
+      "recomputed_mse": 0.016041782743186624,
+      "max_prediction_difference": 0.0
+    },
+    {
+      "run": "results\\paper_width",
+      "model": "hhw_47_RINN_basic",
+      "recomputed_mse": 0.1052794522444906,
+      "max_prediction_difference": 0.0
+    }
+  ]
+}

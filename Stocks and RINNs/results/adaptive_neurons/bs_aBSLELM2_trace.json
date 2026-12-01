@@ -1,0 +1,109 @@
+[
+  {
+    "event": "accept",
+    "neurons": 58,
+    "block": 58,
+    "objective": 1.5464866472962302e-05,
+    "gcv": Infinity
+  },
+  {
+    "event": "penalty",
+    "value": 0.5730491189698292
+  },
+  {
+    "event": "accept",
+    "neurons": 121,
+    "block": 63,
+    "objective": 6.5893716250738366e-06,
+    "gcv": 5.425002898294713e-10
+  },
+  {
+    "event": "accept",
+    "neurons": 175,
+    "block": 54,
+    "objective": 3.842321111613351e-06,
+    "gcv": 3.1719819655246987e-10
+  },
+  {
+    "event": "accept",
+    "neurons": 225,
+    "block": 50,
+    "objective": 3.0863572084471106e-06,
+    "gcv": 2.5207700030573484e-10
+  },
+  {
+    "event": "rerank"
+  },
+  {
+    "event": "accept",
+    "neurons": 289,
+    "block": 64,
+    "objective": 1.7124764472140826e-06,
+    "gcv": 1.361089196948413e-10
+  },
+  {
+    "event": "rerank"
+  },
+  {
+    "event": "accept",
+    "neurons": 353,
+    "block": 64,
+    "objective": 1.2933404214780198e-06,
+    "gcv": 8.377186720816885e-11
+  },
+  {
+    "event": "accept",
+    "neurons": 416,
+    "block": 63,
+    "objective": 1.5583349560826767e-06,
+    "gcv": 9.477485572085614e-11
+  },
+  {
+    "event": "accept",
+    "neurons": 480,
+    "block": 64,
+    "objective": 2.0531373213958744e-06,
+    "gcv": 1.1992085860879974e-10
+  },
+  {
+    "event": "accept",
+    "neurons": 544,
+    "block": 64,
+    "objective": 2.9288360705679233e-06,
+    "gcv": 1.5891561341346918e-10
+  },
+  {
+    "event": "rerank"
+  },
+  {
+    "event": "accept",
+    "neurons": 608,
+    "block": 64,
+    "objective": 4.172318090041097e-06,
+    "gcv": 2.3396734042697834e-10
+  },
+  {
+    "event": "accept",
+    "neurons": 672,
+    "block": 64,
+    "objective": 5.555515458059867e-06,
+    "gcv": 3.4655727730542506e-10
+  },
+  {
+    "event": "rerank"
+  },
+  {
+    "event": "accept",
+    "neurons": 736,
+    "block": 64,
+    "objective": 7.242640269200039e-06,
+    "gcv": 4.698962887708634e-10
+  },
+  {
+    "event": "rerank"
+  },
+  {
+    "event": "stop_gcv",
+    "neurons": 736
+  }
+]

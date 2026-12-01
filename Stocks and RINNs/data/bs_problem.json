@@ -1,0 +1,8 @@
+{
+  "strike": 1.0,
+  "maturity": 1.0,
+  "rate": 0.05,
+  "volatility": 0.2,
+  "s_max": 4.0,
+  "upper_boundary": "gamma"
+}

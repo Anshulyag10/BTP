@@ -1,0 +1,27 @@
+[
+  {
+    "event": "accept",
+    "neurons": 25,
+    "block": 25,
+    "objective": 0.0012597896189774072,
+    "gcv": Infinity
+  },
+  {
+    "event": "penalty",
+    "value": 26.706127047411684
+  },
+  {
+    "event": "accept",
+    "neurons": 68,
+    "block": 43,
+    "objective": 0.0008988095250174698,
+    "gcv": 1.8895008735692127e-07
+  },
+  {
+    "event": "rerank"
+  },
+  {
+    "event": "stop_gcv",
+    "neurons": 68
+  }
+]

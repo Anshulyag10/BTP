@@ -1,0 +1,16 @@
+{
+  "selection": "Per-plan positive-epoch training-PDE-loss checkpoint; then minimum validation price MSE across all five candidates",
+  "seed": 47,
+  "test_not_used_for_selection": true,
+  "source_hashes": {
+    "benchmark.py": "0696975e9d06e7724842c458bc43b46108b7a103dca2d44bd7645d37fe3bbcec",
+    "improved.py": "2a216f9c18080b9f36256f355f7d2985077fc3cebdaf0d947e7f9def9db13b2b",
+    "inference.py": "47aee78d5c4eb7ac9cf7ded15b4516005772a089e1c7494b087063877ddbb8d2",
+    "model.py": "417a22d0be113fb4d9552f9ae6c53c003943e4e8ff72965ba8e5f19e6e2ed23b",
+    "problems.py": "50f9833141c392733babb43375d66271e708a49486c83b9c861145bad77f5851",
+    "references.py": "e3fe6c1ff075b098721866df543d4f7992231ea59e32529e2dd6ba803284d064",
+    "refine.py": "c8ff01016a8f63dc454c83f4bdb664c09dc82a5a15d144ce9b90ec270637e624",
+    "report.py": "98e6d36662d9719cb80312bd517456c34df68543b5b5278877cbfa08f6bcc469",
+    "__init__.py": "966881aa0521cd81458fa9f7289855d1de90144ca02a2e48acbe7174ddd33116"
+  }
+}

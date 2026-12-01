@@ -1,0 +1,17 @@
+{
+  "strike": 1.0,
+  "maturity": 2.0,
+  "kappa_v": 2.0,
+  "theta_v": 0.14,
+  "sigma_v": 0.5,
+  "kappa_r": 0.2,
+  "theta_r": 0.03,
+  "sigma_r": 0.01,
+  "rho_sv": -0.6,
+  "rho_sr": 0.1,
+  "rho_vr": 0.0,
+  "s_max": 4.0,
+  "v_max": 1.5,
+  "r_min": -0.1,
+  "r_max": 0.2
+}

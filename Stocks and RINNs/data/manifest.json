@@ -1,0 +1,10 @@
+{
+  "bs_problem.json": "c6ca3ea7bb73d98c118323e2d986a75eb08fa20d756e784d13eb1e0863ba1b93",
+  "bs_references.npz": "5b47ce0acbf0e41012b60e04aab21728c4ecfa0b2d3c7e10e05dea95297a4c95",
+  "bs_training.npz": "d37944ba44bbeb624a4ba8b834ead1c9992c35822e9f7ba2dbe7f0a4f9eae48d",
+  "existing_baselines.json": "367bcbdf601c885372a90bf185549be39275e81be5b8b211a5093a3acb2d5f57",
+  "hhw_problem.json": "2ae4a3cc91126690a172b94c353c0c18715cbb8394a57c8f90c72e57373d1a7d",
+  "hhw_references.npz": "3628e50808ac3f92f8c8626af12bb50731b4a67c8a4e36c2610fd553400d7cb3",
+  "hhw_reference_diagnostics.json": "e38ecc0187be39ca0678a0e219679d36566493d132a31da4f5d22cdde67556d3",
+  "hhw_training.npz": "0f603324e93996a2799dc8ea3720feee1b9c8c91ae25b0caccdc18ab3f146104"
+}

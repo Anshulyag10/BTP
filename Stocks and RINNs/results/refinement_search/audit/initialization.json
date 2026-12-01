@@ -1,0 +1,28 @@
+[
+  {
+    "init_range": 1.0,
+    "widths": [
+      128,
+      512
+    ],
+    "saturation_fraction": [
+      0.000240325927734375,
+      0.44502830505371094
+    ],
+    "validation_mse": 0.15770337628702366,
+    "pde_score": 0.6147992425434345
+  },
+  {
+    "init_range": 0.2,
+    "widths": [
+      128,
+      512
+    ],
+    "saturation_fraction": [
+      0.0,
+      0.0
+    ],
+    "validation_mse": 0.001121088053438535,
+    "pde_score": 0.09243580976189346
+  }
+]

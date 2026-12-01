@@ -1,0 +1,26 @@
+[
+  {
+    "epoch": 1,
+    "loss_before_update": 101.31542208571292
+  },
+  {
+    "epoch": 100,
+    "loss_before_update": 29.39933951587968
+  },
+  {
+    "epoch": 200,
+    "loss_before_update": 12.5730131167428
+  },
+  {
+    "epoch": 300,
+    "loss_before_update": 11.077483625151324
+  },
+  {
+    "epoch": 400,
+    "loss_before_update": 10.587153908337354
+  },
+  {
+    "epoch": 500,
+    "loss_before_update": 10.475072853012794
+  }
+]

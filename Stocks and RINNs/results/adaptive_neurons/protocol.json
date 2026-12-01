@@ -1,0 +1,98 @@
+{
+  "feature_bank": "selected frozen improved RINN checkpoint for each problem; no hidden weights updated",
+  "selection": "PIELM Schur/GCV forward selection on the weighted PDE/terminal/boundary operator matrix",
+  "mandatory_columns": "constant plus all normalized physical-coordinate affine features; learned RINN neurons are optional",
+  "scalar": "aSLELM, one learned neuron per admission",
+  "block": "aBSLELM, up to 64 learned neurons ranked and jointly admitted per step",
+  "penalty": 0.01,
+  "ridge": 1E-12,
+  "eta": 1E-07,
+  "xi": 0.0,
+  "readout": "final SVD least-squares refit on the selected columns after adaptive admission",
+  "selection_data": "training constraints only; validation and test prices do not enter neuron admission",
+  "test_protocol": "save and hash selected readouts before opening the existing test reference arrays",
+  "models": {
+    "bs": {
+      "checkpoint_sha256": "3a6201ad6c5fa49baa58ec97a0807af77022d6fb05e4498bb5c96a8d45705883",
+      "constraints": 12288,
+      "columns_total": 2051,
+      "mandatory_affine_columns": 3,
+      "optional_rinn_neurons": 2048,
+      "aBSLELM": {
+        "neurons_selected": 1541,
+        "mandatory_columns": 3,
+        "selected_columns": 1544,
+        "training_weighted_sse": 8.452840218584676E-06,
+        "selection_objective": 6.260774214638776E-07,
+        "penalty": 0.01,
+        "ridge": 1E-12,
+        "elapsed_seconds": 6.478208400003496,
+        "frozen_sha256": "d339f980748a943632f8113dd8fca00333506d6ff1a7b71f869890a7072aad07"
+      },
+      "aSLELM": {
+        "neurons_selected": 2033,
+        "mandatory_columns": 3,
+        "selected_columns": 2036,
+        "training_weighted_sse": 8.143317810756176E-06,
+        "selection_objective": 2.0769001985733194E-06,
+        "penalty": 0.01,
+        "ridge": 1E-12,
+        "elapsed_seconds": 94.87996639999619,
+        "frozen_sha256": "71343403eec4b98a91a1807e32229ab707a1aa47567fcf9b89b2b1683aee9cd5"
+      },
+      "aBSLELM2": {
+        "neurons_selected": 736,
+        "mandatory_columns": 3,
+        "selected_columns": 739,
+        "training_weighted_sse": 1.1501129706421599E-05,
+        "selection_objective": 7.242640269200039E-06,
+        "penalty": 0.5730491189698292,
+        "ridge": 1E-12,
+        "elapsed_seconds": 4.705712400005723,
+        "frozen_sha256": "5a3af8feb77e0a8e1cdfbb6b1e1ce715e794c87eabac10d70a3b8ce9222b5eef"
+      }
+    },
+    "hhw": {
+      "checkpoint_sha256": "e5b5b3fe50af3ee7a68195c0dec591dfdac9a65fee46777a071d1ad7b2338792",
+      "constraints": 8192,
+      "columns_total": 2053,
+      "mandatory_affine_columns": 5,
+      "optional_rinn_neurons": 2048,
+      "aSLELM": {
+        "neurons_selected": 2007,
+        "mandatory_columns": 5,
+        "selected_columns": 2012,
+        "training_weighted_sse": 0.0021858660640641085,
+        "selection_objective": 0.000279542047443723,
+        "penalty": 0.01,
+        "ridge": 1E-12,
+        "elapsed_seconds": 80.35229249999975,
+        "frozen_sha256": "01fc82cd8f64cd4efceae83fe026320eae8f6ab955155e572b224d6f52c3f040"
+      },
+      "aBSLELM": {
+        "neurons_selected": 1882,
+        "mandatory_columns": 5,
+        "selected_columns": 1887,
+        "training_weighted_sse": 0.0021869460396230144,
+        "selection_objective": 6.674700131356136E-05,
+        "penalty": 0.01,
+        "ridge": 1E-12,
+        "elapsed_seconds": 8.576581199995417,
+        "frozen_sha256": "12dcab4c8614b480a918fe2961d761c4a3af274a0a8571edbc51b51eb92c0c81"
+      },
+      "aBSLELM2": {
+        "neurons_selected": 68,
+        "mandatory_columns": 5,
+        "selected_columns": 73,
+        "training_weighted_sse": 0.03279436710866335,
+        "selection_objective": 0.0008988095250174698,
+        "penalty": 26.706127047411684,
+        "ridge": 1E-12,
+        "elapsed_seconds": 0.40689800000109244,
+        "frozen_sha256": "d6cc8bc06428f12ba44118fb55270edab2a25f59724edf01a9025dc68a2cff4f"
+      }
+    }
+  },
+  "test_evaluated_after_frozen_selection": true,
+  "adaptive_block": "aBSLELM2, data-adaptive GCV penalty with within-stage penalty updates"
+}
